@@ -4,7 +4,7 @@ I am a Platform & Site Reliability Engineer focused on building secure, scalable
 
 - 🚀 Currently scaling high-fidelity infrastructure sandboxes and optimizing CI/CD test gates.
 - 💡 Deeply passionate about Infrastructure as Code (IaC), zero-downtime release engineering, and systems risk mitigation.
-- 🛠️ Completed a self-driven, 70-day intensive DevOps engineering sprint mastering advanced cloud architectures.
+
 
 ---
 
