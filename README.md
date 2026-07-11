@@ -6,6 +6,10 @@ I am a Platform & Site Reliability Engineer focused on building secure, scalable
 - 💡 Deeply passionate about Infrastructure as Code (IaC), zero-downtime release engineering, and systems risk mitigation.
 
 
+
+
+---
+
 ### 🛠️ Technical Ecosystem
 
 **Languages & Scripting**
@@ -29,18 +33,6 @@ I am a Platform & Site Reliability Engineer focused on building secure, scalable
 **Observability & Telemetry**
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-
----
-
-### 🛠️ Technical Ecosystem
-
-- **Languages & Scripting:** Python, Advanced Bash/Shell Scripting, SQL
-- **CI/CD & GitOps:** ArgoCD, Jenkins (Pipelines-as-Code), GitHub Actions, Git
-- **Containers & Orchestration:** Docker, Docker Compose, Kubernetes (Workload Scaling & Core Primitives)
-- **Cloud Infrastructure:** AWS Architecture (EC2, VPC, S3, IAM, Route53), Terraform (IaC)
-- **Observability & Telemetry:** Grafana, Prometheus, System Telemetry Daemons, Log Parsing
-
 ---
 
 ### 🚀 Featured Sandbox Architectures & Repositories
