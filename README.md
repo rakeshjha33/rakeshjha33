@@ -59,4 +59,4 @@ A risk-averse, production-grade staging environment built to validate applicatio
 - **LinkedIn:** [linkedin.com/in/rakeshjha33](https://linkedin.com/in/rakeshjha33)
 - **Twitter/X:** [x.com/rakeshjha2003](https://x.com/rakeshjha2003)
 - **Email:** [rakeshraghavjha.30march@gmail.com](mailto:rakeshraghavjha.30march@gmail.com)
-- **Portfolio:** [https://rakesh-jha-portfolio-kappa.vercel.app]
+- **Portfolio:** [ https://rakesh-jha-portfolio-kappa.vercel.app] (https://rakesh-jha-portfolio-kappa.vercel.app/)
