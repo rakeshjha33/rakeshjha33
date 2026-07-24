@@ -52,6 +52,19 @@ A risk-averse, production-grade staging environment built to validate applicatio
 - **Impact:** Leveraged Terraform to provision isolated compute clusters, deploying custom automated Python telemetry daemons to detect resource bottlenecks and route alerts to communication channels.
 - **Tech Stack:** Terraform, AWS/Cloud Compute, Linux Utilities, Grafana Cloud
 
+#### 4. # Enterprise-Microservices-GitOps-Pipeline-on-AWS-EKS
+
+Deployed an 11-tier polyglot microservices application (Online Boutique) on AWS EKS using Terraform for automated IaC provisioning.
+
+Engineered an automated GitOps deployment workflow using ArgoCD and Helm, achieving zero-downtime continuous delivery.
+
+Configured a Jenkins CI pipeline for automated container building, security scanning, and pushing release artifacts to AWS ECR.
+
+Implemented cluster-wide observability using Prometheus & Grafana, building custom dashboards for inter-service gRPC communication and node resource tracking.
+
+UPDATE : This Project is currently in Progress and Will be Completed before 9 AUgust 2026.
+
+
 ---
 
 ### 📊 Let's Connect!
